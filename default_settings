@@ -1,0 +1,9 @@
+70, 50, 1, False, False, True, True,
+ 0   1  2    3     4      5
+0 - music
+1 - sound
+2 - difficulty
+3 - full screen
+4 - relative controls
+5 - draw cells
+6 - show score
